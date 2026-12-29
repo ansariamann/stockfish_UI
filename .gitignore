@@ -1,0 +1,21 @@
+# Python and local settings
+__pycache__/
+*.py[cod]
+.venv/
+.env
+
+# Local Stockfish distribution
+/*.exe
+/*.nnue
+/AUTHORS
+/CITATION.cff
+/CONTRIBUTING.md
+/Copying.txt
+/STOCKFISH.md
+/Top CPU Contributors.txt
+/scripts/
+/src/
+/wiki/
+
+# Legacy standalone proxy unused by the Python launcher
+/chess_ui/server.js
